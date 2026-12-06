@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>Do Not Join PSNI</title>
-    <link href="https://github.com/dy77phgmfp-code/donotjoinpsni/feed.xml" rel="self" />
-    <link href="https://github.com/dy77phgmfp-code/donotjoinpsni" />
+    <link href="https://donotjoinpsni.co.uk/feed.xml" rel="self" />
+    <link href="https://donotjoinpsni.co.uk" />
     <updated>1970-01-01T01:00:00+01:00</updated>
     <author>
         <name>Admin</name>
     </author>
-    <id>https://github.com/dy77phgmfp-code/donotjoinpsni</id>
+    <id>https://donotjoinpsni.co.uk</id>
 
 </feed>

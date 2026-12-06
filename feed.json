@@ -2,10 +2,10 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "Do Not Join PSNI",
     "description": "",
-    "home_page_url": "https://github.com/dy77phgmfp-code/donotjoinpsni",
-    "feed_url": "https://github.com/dy77phgmfp-code/donotjoinpsni/feed.json",
+    "home_page_url": "https://donotjoinpsni.co.uk",
+    "feed_url": "https://donotjoinpsni.co.uk/feed.json",
     "user_comment": "",
-    "icon": "https://github.com/dy77phgmfp-code/donotjoinpsni/media/website/DNJRUC.png",
+    "icon": "https://donotjoinpsni.co.uk/media/website/DNJRUC.png",
     "author": {
         "name": "Admin"
     },
