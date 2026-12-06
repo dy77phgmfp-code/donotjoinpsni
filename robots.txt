@@ -1,3 +1,2 @@
 User-agent: *
-Disallow:
-Sitemap: https://github.com/dy77phgmfp-code/donotjoinpsni/sitemap.xml
+Disallow: /
